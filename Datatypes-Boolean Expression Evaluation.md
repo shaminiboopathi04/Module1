@@ -29,7 +29,8 @@ print("d:", d)
 ~~~
 
 ## Output
-<img width="145" height="72" alt="image" src="https://github.com/user-attachments/assets/5678c041-3f2d-4ed4-907c-b72813c036fe" />
+<img width="145" height="75" alt="image" src="https://github.com/user-attachments/assets/fc8d7107-771f-46a7-b6a1-723c6b46ff6a" />
+
 
 ## Result
 Thus,To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False` is done.
